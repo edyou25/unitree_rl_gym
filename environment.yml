@@ -1,0 +1,51 @@
+name: unitree-rl
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  # PyTorch with CUDA 12.1 support (compatible with your CUDA 12.8 driver)
+  - pytorch=2.3.1
+  - torchvision=0.18.1
+  - torchaudio=2.3.1
+  - pytorch-cuda=12.1
+  
+  # Scientific computing
+  - numpy>=1.21.0
+  - scipy
+  - matplotlib
+  - pandas
+  
+  # Machine Learning & RL
+  - scikit-learn
+  - tensorboard
+  - opencv
+  
+  # Development tools
+  - pip
+  - git
+  - cmake
+  - make
+  
+  # System utilities
+  - wget
+  - curl
+  
+  # Additional dependencies via pip
+  - pip:
+    # Isaac Gym dependencies (will be installed separately)
+    - gym>=0.21.0
+    - pyyaml
+    - tensorboardX
+    - imageio
+    - imageio-ffmpeg
+    - pybullet
+    - transforms3d
+    - wandb
+    # Additional packages that might be needed
+    - termcolor
+    - tqdm
+    - colorama
+    - psutil
